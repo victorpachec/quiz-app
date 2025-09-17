@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "qual personage cura vida",
+      option1: "moco",
+      option2: "kelly",
+      option3: "alok",
+      option4: "rafael",
+      ans: 3,
+    },
+    {
+      question: "qual foi o primeiro mapa do jogo",
+      option1: "purgatorio",
+      option2: "bermuda",
+      option3: "bermuda remasterizado",
+      option4: "Spinosaurus",
+      ans: 2,
+    },
+    {
+      question: "qual e a coisa mais rara do jogo?",
+      option1: "angelical",
+      option2: "calça down",
+      option3: "porco rosa.",
+      option4: "primeiro passe(roupa femenina)",
+      ans: 3,
+    },
+    {
+      question: "qual time de futebol ganhou uma camisa no jogo",
+      option1: "corinthians",
+      option2: "palmeiras",
+      option3: "flamengo",
+      option4: "sao paulo",
+      ans: 1,
+    },
+    {
+      question: "qual foi o primeiro campeao mundial brasileiro?",
+      option1: "corinthains",
+      option2: "los grandes",
+      option3: "loud",
+      option4: "god",
+      ans: 1,
+    },
+  ];
